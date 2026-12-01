@@ -67,5 +67,5 @@ group :test do
   gem "cuprite", "~> 0.20"
   gem "pdf-reader", "~> 2.16", require: false
   gem "simplecov", "~> 1.3", require: false
-  gem "webmock", "~> 3.40"
+  gem "webmock", "~> 3.42"
 end
