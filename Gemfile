@@ -54,7 +54,7 @@ group :development, :test do
   gem "rubocop-factory_bot", require: false
   gem "rubocop-performance", require: false
   gem "rubocop-rails", "~> 2.38", require: false
-  gem "rubocop-rspec", "~> 3.10", require: false
+  gem "rubocop-rspec", "~> 3.11", require: false
   gem "rubocop-rspec_rails", require: false
 end
 
